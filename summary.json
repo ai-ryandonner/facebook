@@ -1,0 +1,293 @@
+{
+ "generated_at": "2026-12-09T18:12-06:00",
+ "total": 160,
+ "listo": 105,
+ "pendiente": 55,
+ "feed_url": "https://7c2b8843-f75e-4182-bc52-d10061877a62.frame.claudeusercontent.com/_f/latest/catalogo_facebook.csv",
+ "csv_bytes": 277937,
+ "csv_sha256": "38f823b46ee589dbe49ca99604dc9455ea1d82fd6b8291285f3b6278381c07de",
+ "xml_feed_url": "https://7c2b8843-f75e-4182-bc52-d10061877a62.frame.claudeusercontent.com/_f/latest/catalogo_facebook.xml",
+ "xml_bytes": 471222,
+ "xml_sha256": "7a337d8d931dccb001d5ddc8b3d06fc6ea1fd92d7bfa9140df93a012c7778579",
+ "developments": 5,
+ "sin_imagen": 37,
+ "sin_coordenadas": 19,
+ "por_scrapear": 0,
+ "pendientes": [
+  {
+   "nombre": "Brisas del Mar Departamento 07",
+   "agente": "Felipe Rubio",
+   "faltan": "image[0].url, url"
+  },
+  {
+   "nombre": "Brisas del Mar Departamento 09",
+   "agente": "Felipe Rubio",
+   "faltan": "image[0].url, url"
+  },
+  {
+   "nombre": "Brisas del Mar Departamento 10",
+   "agente": "Felipe Rubio",
+   "faltan": "image[0].url, url"
+  },
+  {
+   "nombre": "Brisas del Mar Local Comercial 2",
+   "agente": "Felipe Rubio",
+   "faltan": "image[0].url, url"
+  },
+  {
+   "nombre": "Brisas del Mar Local Comercial 4",
+   "agente": "Felipe Rubio",
+   "faltan": "image[0].url, url, address.postal_code, latitude/longitude"
+  },
+  {
+   "nombre": "Casa Cipreses",
+   "agente": "Felipe Rubio",
+   "faltan": "latitude/longitude"
+  },
+  {
+   "nombre": "Casa Colonia Independencia",
+   "agente": "Anahi Garay",
+   "faltan": "image[0].url, url"
+  },
+  {
+   "nombre": "CASA LAS GARZAS",
+   "agente": "Gabriela González",
+   "faltan": "latitude/longitude"
+  },
+  {
+   "nombre": "Casa Santa Julia",
+   "agente": "Ivan Salomon",
+   "faltan": "image[0].url, url"
+  },
+  {
+   "nombre": "CONDO MALIBU 805",
+   "agente": "Raul Serna",
+   "faltan": "latitude/longitude"
+  },
+  {
+   "nombre": "CONDO ROMANTICA - PIER 57 UNIT 404",
+   "agente": "Jose Escobar",
+   "faltan": "latitude/longitude"
+  },
+  {
+   "nombre": "COTO FLAMINGO'S 23",
+   "agente": "Wynand Jonker",
+   "faltan": "latitude/longitude"
+  },
+  {
+   "nombre": "CV Pontevedra",
+   "agente": "Ana Cristina Gonzalez Ornelas",
+   "faltan": "image[0].url, url"
+  },
+  {
+   "nombre": "D'Residences 1A",
+   "agente": "Derek Carkner",
+   "faltan": "latitude/longitude"
+  },
+  {
+   "nombre": "Eco Cunas Maja #1 Ocean",
+   "agente": "Aldo Salcido",
+   "faltan": "image[0].url, url"
+  },
+  {
+   "nombre": "Eco Cunas Maja #6 Jungle",
+   "agente": "Aldo Salcido",
+   "faltan": "image[0].url, url"
+  },
+  {
+   "nombre": "EL CERRITO",
+   "agente": "MOMO Kallins",
+   "faltan": "latitude/longitude"
+  },
+  {
+   "nombre": "Hidden Park 201 Seller",
+   "agente": "Adrian Jackson",
+   "faltan": "latitude/longitude"
+  },
+  {
+   "nombre": "HOME 102",
+   "agente": "Eric Montero Vilchis",
+   "faltan": "image[0].url, url"
+  },
+  {
+   "nombre": "HOME 201",
+   "agente": "Eric Montero Vilchis",
+   "faltan": "image[0].url, url"
+  },
+  {
+   "nombre": "HOME 202",
+   "agente": "Eric Montero Vilchis",
+   "faltan": "image[0].url, url"
+  },
+  {
+   "nombre": "HOME 301",
+   "agente": "Eric Montero Vilchis",
+   "faltan": "image[0].url, url"
+  },
+  {
+   "nombre": "HOME 302",
+   "agente": "Eric Montero Vilchis",
+   "faltan": "image[0].url, url"
+  },
+  {
+   "nombre": "HOME 401",
+   "agente": "Eric Montero Vilchis",
+   "faltan": "image[0].url, url"
+  },
+  {
+   "nombre": "HOME 402",
+   "agente": "Eric Montero Vilchis",
+   "faltan": "image[0].url, url"
+  },
+  {
+   "nombre": "HOME 502",
+   "agente": "Eric Montero Vilchis",
+   "faltan": "image[0].url, url"
+  },
+  {
+   "nombre": "Juárez 217 Sea Horse Rest",
+   "agente": "Miriam Flores",
+   "faltan": "latitude/longitude"
+  },
+  {
+   "nombre": "La Joya 510",
+   "agente": "Sasha Karaliova",
+   "faltan": "latitude/longitude"
+  },
+  {
+   "nombre": "Las Verandas de Amapas 104",
+   "agente": "Adrian Jackson",
+   "faltan": "latitude/longitude"
+  },
+  {
+   "nombre": "Lazaro Cardenas 572",
+   "agente": "Jonathan Anderson",
+   "faltan": "latitude/longitude"
+  },
+  {
+   "nombre": "Lot Naranjo",
+   "agente": "Sean Hollingsworth",
+   "faltan": "latitude/longitude"
+  },
+  {
+   "nombre": "Lot Solar Urbano",
+   "agente": "George Michael Cousineau",
+   "faltan": "image[0].url, url"
+  },
+  {
+   "nombre": "LOTE CAMICHIN 9",
+   "agente": "Raul Serna",
+   "faltan": "image[0].url, url"
+  },
+  {
+   "nombre": "Lote Coral 13",
+   "agente": "Raul Serna",
+   "faltan": "image[0].url, url"
+  },
+  {
+   "nombre": "Lote Coral 14",
+   "agente": "Raul Serna",
+   "faltan": "image[0].url, url"
+  },
+  {
+   "nombre": "Lote Coral 23",
+   "agente": "Raul Serna",
+   "faltan": "image[0].url, url"
+  },
+  {
+   "nombre": "Lotes San Sebastian 10",
+   "agente": "MOMO Kallins",
+   "faltan": "image[0].url, url"
+  },
+  {
+   "nombre": "Lotes San Sebastian 4",
+   "agente": "MOMO Kallins",
+   "faltan": "image[0].url, url"
+  },
+  {
+   "nombre": "Lotes San Sebastian 5",
+   "agente": "MOMO Kallins",
+   "faltan": "image[0].url, url"
+  },
+  {
+   "nombre": "Lotes San Sebastian 6",
+   "agente": "MOMO Kallins",
+   "faltan": "image[0].url, url"
+  },
+  {
+   "nombre": "Lotes San Sebastian 7",
+   "agente": "MOMO Kallins",
+   "faltan": "image[0].url, url"
+  },
+  {
+   "nombre": "Lotes San Sebastian 8",
+   "agente": "MOMO Kallins",
+   "faltan": "image[0].url, url"
+  },
+  {
+   "nombre": "Lotes San Sebastian Fracción 2 de Lote 3",
+   "agente": "MOMO Kallins",
+   "faltan": "image[0].url, url"
+  },
+  {
+   "nombre": "Mayto E",
+   "agente": "Leo Patino",
+   "faltan": "address.postal_code, latitude/longitude, neighborhood[0]"
+  },
+  {
+   "nombre": "Pisa 105 D´Toscana",
+   "agente": "Sasha Karaliova",
+   "faltan": "latitude/longitude"
+  },
+  {
+   "nombre": "Rivera Cuale 403",
+   "agente": "Derek Carkner",
+   "faltan": "latitude/longitude"
+  },
+  {
+   "nombre": "Tamarindos, Lomas, CDMX",
+   "agente": "Sasha Karaliova",
+   "faltan": "latitude/longitude"
+  },
+  {
+   "nombre": "Terreno Gargantillo",
+   "agente": "Miguel Salazar",
+   "faltan": "image[0].url, url, latitude/longitude"
+  },
+  {
+   "nombre": "VISTA CUALE UNIDAD 102",
+   "agente": "Jose Escobar",
+   "faltan": "image[0].url, url"
+  },
+  {
+   "nombre": "VISTA CUALE UNIDAD 202",
+   "agente": "Jose Escobar",
+   "faltan": "image[0].url, url"
+  },
+  {
+   "nombre": "VISTA CUALE UNIDAD 505",
+   "agente": "Jose Escobar",
+   "faltan": "image[0].url, url"
+  },
+  {
+   "nombre": "ECO CUNAS",
+   "agente": "Sean Hollingsworth",
+   "faltan": "price, image[0].url, url"
+  },
+  {
+   "nombre": "Home Luxury Living",
+   "agente": "Eric Montero Vilchis",
+   "faltan": "image[0].url, url"
+  },
+  {
+   "nombre": "MIRAMAR II",
+   "agente": "Ana Luisa Estrada",
+   "faltan": "price"
+  },
+  {
+   "nombre": "XUNA",
+   "agente": "Juan Pablo \"JP\" Iñiguez",
+   "faltan": "price, image[0].url, url"
+  }
+ ]
+}
